@@ -19,6 +19,5 @@ public class MyRestTest {
         Response response = requestSpecification.get();
         ValidatableResponse validatableResponse = response.then();
         validatableResponse.statusCode(200);
-
     }
 }
