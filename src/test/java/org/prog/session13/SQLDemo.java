@@ -5,6 +5,11 @@ import org.testng.annotations.Test;
 
 import java.sql.*;
 
+//TODO: using previous homework
+//TODO: create DB table phones
+//TODO: during test: if goods id (артикул) is not found in DB - store it + price + model name
+//TODO: if goods_id (артикул) is present in DB - assert price and model name equal present page data
+
 public class SQLDemo {
 
     @SneakyThrows
