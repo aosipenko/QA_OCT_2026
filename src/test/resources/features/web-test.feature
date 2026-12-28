@@ -3,11 +3,14 @@ Feature: ny demo feature
   Background:
     Given Before scenario
 
+  @group_2
+  @skip
   Scenario:
     Given i click COOKIES_LINK
     Given i click COOKIES_BUTTON_ACCEPT
     Given i click SEARCH_BAR
 
+  @group_1
   Scenario: my scenario 1
 #         i create ........... user in DB
     Given i create "My Demo User" user in DB
@@ -23,6 +26,7 @@ Feature: ny demo feature
       | of     |
       | string |
 
+  @group_2
   Scenario:
     Given data table two:
       | key_1 | value_1 |
@@ -32,6 +36,7 @@ Feature: ny demo feature
       | key_5 | value_5 |
       | key_6 | value_6 |
 
+  @group_1 @group_2
   Scenario Outline:
     Given i create "<value>" user in DB
     Examples:
